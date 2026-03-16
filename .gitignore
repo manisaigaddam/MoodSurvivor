@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+build/
+
+# Environment files — NEVER commit real keys!
+.env
+.env.*
+*.env.local
+!.env.example
+!**/.env.example
+
+# Hardhat build artifacts & cache
+contracts/artifacts/
+contracts/cache/
+contracts/deployment.json
+
+# VPS ABI copied from hardhat (regeneratable)
+vps/MoodSurvivorBetting.json
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+DEMO_VIDEO_SCRIPT.md

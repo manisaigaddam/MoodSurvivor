@@ -1,0 +1,89 @@
+.event-log {
+  flex: 1;
+  min-height: 150px;
+  max-height: 400px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.events-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.no-events {
+  font-size: 0.8rem;
+}
+
+.event-item {
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+  background: rgba(255, 255, 255, 0.02);
+  border-left: 3px solid var(--border);
+  animation: slideIn 0.3s ease;
+}
+
+.event-phaseChange {
+  border-left-color: var(--accent);
+  background: rgba(168, 85, 247, 0.06);
+}
+
+.event-announcement {
+  border-left-color: var(--warning);
+  background: rgba(245, 158, 11, 0.06);
+  font-weight: 600;
+}
+
+.event-dangerHit, .event-bossHit, .event-deadZoneHit {
+  border-left-color: var(--danger);
+  background: rgba(239, 68, 68, 0.06);
+}
+
+.event-powerUp {
+  border-left-color: var(--success);
+  background: rgba(34, 197, 94, 0.06);
+}
+
+.event-bonus {
+  border-left-color: var(--warning);
+  background: rgba(245, 158, 11, 0.06);
+}
+
+.event-dangerWave {
+  border-left-color: var(--blue);
+  background: rgba(59, 130, 246, 0.06);
+  font-weight: 600;
+}
+
+.event-bossSpawn {
+  border-left-color: var(--danger);
+  background: rgba(239, 68, 68, 0.08);
+  font-weight: 600;
+}
+
+.event-shrink {
+  border-left-color: var(--text-dim);
+  background: rgba(136, 136, 170, 0.06);
+  font-weight: 600;
+}
+
+.event-death {
+  border-left-color: var(--danger);
+  background: rgba(239, 68, 68, 0.1);
+  font-weight: 700;
+}
+
+.event-victory {
+  border-left-color: var(--success);
+  background: rgba(34, 197, 94, 0.1);
+  font-weight: 700;
+}
+
+.event-text {
+  line-height: 1.3;
+}

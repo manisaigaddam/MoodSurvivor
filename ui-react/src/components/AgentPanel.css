@@ -1,0 +1,107 @@
+.agent-panel {
+  min-height: 200px;
+}
+
+.mood-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: rgba(168, 85, 247, 0.08);
+  border: 1px solid rgba(168, 85, 247, 0.2);
+  border-radius: 10px;
+  margin-bottom: 14px;
+}
+
+.mood-emoji {
+  font-size: 2rem;
+}
+
+.mood-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.mood-name {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--accent);
+}
+
+.sensor-data {
+  font-size: 0.72rem;
+  color: var(--text-dim);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Personality Bars */
+.personality-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.p-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.p-bar-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: var(--text-dim);
+}
+
+.p-bar-value {
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.p-bar-track {
+  height: 5px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.p-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.5s ease;
+}
+
+/* Agent Thought */
+.agent-thought {
+  margin-top: 14px;
+  padding: 10px;
+  background: rgba(6, 182, 212, 0.06);
+  border: 1px solid rgba(6, 182, 212, 0.15);
+  border-radius: 8px;
+  font-size: 0.75rem;
+}
+
+.thought-label {
+  font-weight: 600;
+  color: var(--cyan);
+  margin-bottom: 4px;
+}
+
+.thought-text {
+  color: var(--text-dim);
+  line-height: 1.4;
+  margin-bottom: 4px;
+}
+
+.thought-move {
+  color: var(--text);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.text-dim {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+}

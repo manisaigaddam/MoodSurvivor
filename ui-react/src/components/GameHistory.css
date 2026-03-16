@@ -1,0 +1,66 @@
+.game-history {
+  max-height: 300px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+}
+
+.history-item {
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.history-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.history-match {
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--text-dim);
+}
+
+.history-result {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 1px 8px;
+  border-radius: 4px;
+}
+
+.history-result.result-over {
+  background: rgba(34, 197, 94, 0.15);
+  color: var(--success);
+}
+
+.history-result.result-under {
+  background: rgba(239, 68, 68, 0.15);
+  color: var(--danger);
+}
+
+.history-score {
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: 'JetBrains Mono', monospace;
+  color: var(--accent);
+}
+
+.history-details {
+  display: flex;
+  gap: 12px;
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  margin-top: 3px;
+}
